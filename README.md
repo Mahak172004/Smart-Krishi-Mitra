@@ -57,8 +57,8 @@ Over **86% of Indian farmers** are small or marginal landholders who face asymme
 
 ### 1. Clone the Repository & Install Dependencies
 ```bash
-git clone <your-repo-url>
-cd "major project"
+git clone https://github.com/Mahak172004/Smart-Krishi-Mitra.git
+cd Smart-Krishi-Mitra
 python -m venv venv
 # Windows PowerShell:
 .\venv\Scripts\Activate.ps1
